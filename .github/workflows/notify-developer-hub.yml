@@ -30,7 +30,7 @@ jobs:
           fi
 
           PAYLOAD=$(jq -n \
-            --arg product "CUYARA Core" \
+            --arg product "CUYARA Lite" \
             --arg repository "$SOURCE_REPO" \
             --arg tag "$RELEASE_TAG" \
             --arg release_url "$RELEASE_URL" \
